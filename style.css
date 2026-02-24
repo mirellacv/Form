@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7a674a3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.caixa {
+    background-color: white;
+    padding: 20px;
+    width: 300px;
+    border-radius: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+}
+
+input {
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 34px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background: #ff6403e8;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 34px;
+}

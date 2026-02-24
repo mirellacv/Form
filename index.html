@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="caixa">
+        <h2>Formulário de Contato</h2>
+        <p>Preencha todos os campos</p>
+
+        <form onsubmit="return validarFormulario()">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+            <label for="idade">Idade</label>
+            <input type="text" id="idade" name="idade" placeholder="Digite sua idade" required>
+
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="exemplo@gmail.com" required>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
